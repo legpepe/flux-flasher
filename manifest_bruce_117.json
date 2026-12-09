@@ -1,0 +1,14 @@
+{
+  "name": "bruce 1.17",
+  "version": "1.17",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [{ "path": "bruce_117.bin", "offset": 0 }]
+    },
+    {
+      "chipFamily": "esp32s3",
+      "parts": [{ "path": "bruce_117.bin", "offset": 0 }]
+    }
+  ]
+}
